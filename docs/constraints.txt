@@ -2,6 +2,6 @@
 # These constrain documentation builds only; package support stays in pyproject.toml.
 econml==0.17.0
 causalml==0.18.0
-doubleml==0.11.4
+doubleml==0.11.5
 stochtree==0.4.5
 scikit-learn==1.9.1
